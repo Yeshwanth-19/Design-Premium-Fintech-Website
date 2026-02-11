@@ -6,6 +6,7 @@ import { GiftFolioSection } from './components/GiftFolioSection';
 import { HowItWorksSection } from './components/HowItWorksSection';
 import { WhyGiftMintSection } from './components/WhyGiftMintSection';
 import { CorporateSection } from './components/CorporateSection';
+import { AppDownloadSection } from './components/AppDownloadSection';
 import { FinalCTASection } from './components/FinalCTASection';
 import { Footer } from './components/Footer';
 
@@ -21,9 +22,12 @@ export default function App() {
         <HowItWorksSection />
         <WhyGiftMintSection />
         <CorporateSection />
+        <AppDownloadSection />
         <FinalCTASection />
       </main>
       <Footer />
     </div>
   );
 }
+
+

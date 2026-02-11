@@ -10,7 +10,15 @@ export function BuySellSection() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-[#EDEDED] to-[#f0f0f0]">
+    <section className="py-20 bg-gradient-to-br from-[#EDEDED] to-[#f0f0f0]"
+     style={{
+        backgroundImage:
+          "url('/src/assets/Vector.png'), linear-gradient(135deg, #ffffff 0%, #f8fdf9 55%, #f5f9f7 100%)",
+        backgroundRepeat: "repeat, no-repeat",
+        backgroundPosition: "top left, center",
+        backgroundSize: "520px auto, cover",
+      }}
+    >
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left - Image */}
@@ -24,7 +32,7 @@ export function BuySellSection() {
             </div>
             
             {/* Floating badge */}
-            <div className="absolute -top-4 -right-4 bg-[#E6AE61] rounded-full px-6 py-3 shadow-lg">
+            <div className="absolute -top-4 -right-4 bg-[#fed42d] rounded-full px-6 py-3 shadow-lg">
               <div className="text-center">
                 <div className="font-bold text-[#333333] text-lg">Live Prices</div>
                 <div className="text-xs text-[#333333]">24/7 Trading</div>
@@ -69,3 +77,5 @@ export function BuySellSection() {
     </section>
   );
 }
+
+

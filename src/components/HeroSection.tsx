@@ -1,8 +1,17 @@
 import { ImageWithFallback } from './figma/ImageWithFallback';
-
+import HeroImage from "../assets/money-fantasy-scene.jpg"
 export function HeroSection() {
   return (
-    <section className="bg-gradient-to-br from-white via-[#f8fdf9] to-[#f5f9f7] py-20 lg:py-28">
+    <section
+      className="bg-gradient-to-br from-white via-[#f8fdf9] to-[#f5f9f7] py-20 lg:py-20"
+      style={{
+        backgroundImage:
+          "url('/src/assets/Vector.png'), linear-gradient(135deg, #ffffff 0%, #f8fdf9 55%, #f5f9f7 100%)",
+        backgroundRepeat: "repeat, no-repeat",
+        backgroundPosition: "top left, center",
+        backgroundSize: "520px auto, cover",
+      }}
+    >
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
@@ -21,12 +30,15 @@ export function HeroSection() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <button className="px-8 py-4 font-semibold bg-[#E6AE61] text-[#333333] rounded-lg hover:bg-[#d4a057] transition-all shadow-md hover:shadow-lg">
+              <a
+                href="#app-download"
+                className="inline-flex items-center justify-center px-8 py-4 font-semibold bg-[#fed42d] text-[#333333] rounded-lg hover:bg-[#d4a057] transition-all shadow-md hover:shadow-lg"
+              >
                 Start Saving
-              </button>
-              <button className="px-8 py-4 font-semibold border-2 border-[#184F38] text-[#184F38] rounded-lg hover:bg-[#184F38] hover:text-white transition-all">
+              </a>
+              {/* <button className="px-8 py-4 font-semibold border-2 border-[#184F38] text-[#184F38] rounded-lg hover:bg-[#184F38] hover:text-white transition-all">
                 Book Corporate Demo
-              </button>
+              </button> */}
             </div>
 
             {/* Trust Indicators */}
@@ -62,7 +74,8 @@ export function HeroSection() {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1762463176319-8416bf1e6a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYmFycyUyMHdlYWx0aCUyMGludmVzdG1lbnR8ZW58MXx8fHwxNzcwNjMzNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                // src="https://images.unsplash.com/photo-1762463176319-8416bf1e6a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYmFycyUyMHdlYWx0aCUyMGludmVzdG1lbnR8ZW58MXx8fHwxNzcwNjMzNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                src={HeroImage}
                 alt="Digital Gold Investment"
                 className="w-full h-auto object-cover"
               />
@@ -73,12 +86,12 @@ export function HeroSection() {
             {/* Floating card */}
             <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-6 border border-[#D3D3D3]">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-full bg-[#E6AE61]/20 flex items-center justify-center">
+                <div className="w-12 h-12 rounded-full bg-[#fed42d]/20 flex items-center justify-center">
                   <span className="text-2xl">🏆</span>
                 </div>
                 <div>
                   <div className="font-bold text-[#184F38]">Trusted Platform</div>
-                  <div className="text-sm text-[#6B6B6B]">10,000+ investors</div>
+                  {/* <div className="text-sm text-[#6B6B6B]">10,000+ investors</div> */}
                 </div>
               </div>
             </div>
@@ -88,3 +101,5 @@ export function HeroSection() {
     </section>
   );
 }
+
+
