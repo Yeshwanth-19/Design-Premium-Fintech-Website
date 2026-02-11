@@ -1,5 +1,6 @@
 import { Upload, BarChart3, Palette, FileText } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import corporategift from "../assets/corporate-gift.jpg"
 
 export function CorporateSection() {
   const features = [
@@ -32,7 +33,7 @@ export function CorporateSection() {
           {/* Left - Content */}
           <div className="space-y-8">
             <div>
-              <div className="inline-block px-4 py-2 bg-[#E6AE61]/20 rounded-full mb-4">
+              <div className="inline-block px-4 py-2 bg-[#fed42d]/20 rounded-full mb-4">
                 <span className="text-sm font-semibold text-[#184F38]">CORPORATE SOLUTIONS</span>
               </div>
               <h2 className="text-3xl lg:text-4xl font-bold text-[#184F38] mb-4">
@@ -50,8 +51,8 @@ export function CorporateSection() {
                 return (
                   <div key={index} className="flex gap-3">
                     <div className="flex-shrink-0">
-                      <div className="w-10 h-10 rounded-lg bg-[#E6AE61]/20 flex items-center justify-center">
-                        <IconComponent className="w-5 h-5 text-[#E6AE61]" />
+                      <div className="w-10 h-10 rounded-lg bg-[#fed42d]/20 flex items-center justify-center">
+                        <IconComponent className="w-5 h-5 text-[#fed42d]" />
                       </div>
                     </div>
                     <div>
@@ -67,22 +68,14 @@ export function CorporateSection() {
               })}
             </div>
 
-            {/* CTA */}
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <button className="px-8 py-4 bg-[#184F38] text-white font-semibold rounded-lg hover:bg-[#0f3d2a] transition-colors shadow-md">
-                Book a Demo
-              </button>
-              <button className="px-8 py-4 border-2 border-[#184F38] text-[#184F38] font-semibold rounded-lg hover:bg-[#184F38] hover:text-white transition-all">
-                Download Brochure
-              </button>
-            </div>
           </div>
 
           {/* Right - Image */}
           <div className="relative">
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1758518732175-5d608ba3abdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHRlYW0lMjBvZmZpY2UlMjBwcm9mZXNzaW9uYWx8ZW58MXx8fHwxNzcwNTkzNzc3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                // src="https://images.unsplash.com/photo-1758518732175-5d608ba3abdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHRlYW0lMjBvZmZpY2UlMjBwcm9mZXNzaW9uYWx8ZW58MXx8fHwxNzcwNTkzNzc3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                src={corporategift}
                 alt="Corporate Team"
                 className="w-full h-auto object-cover"
               />
@@ -90,17 +83,17 @@ export function CorporateSection() {
 
             {/* Floating testimonial */}
             <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-4 max-w-xs border border-[#D3D3D3]">
-              <div className="flex gap-1 mb-2">
+              {/* <div className="flex gap-1 mb-2">
                 {[1, 2, 3, 4, 5].map((star) => (
-                  <svg key={star} className="w-4 h-4 text-[#E6AE61] fill-current" viewBox="0 0 20 20">
+                  <svg key={star} className="w-4 h-4 text-[#fed42d] fill-current" viewBox="0 0 20 20">
                     <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
                   </svg>
                 ))}
-              </div>
+              </div> */}
               <p className="text-xs text-[#333333] mb-2">
-                "Best corporate gifting solution we've used"
+                Best Corporate Gifting Solution
               </p>
-              <p className="text-xs text-[#6B6B6B]">— HR Manager, Tech Company</p>
+              <p className="text-xs text-[#6B6B6B]"> Gift to your employees </p>
             </div>
           </div>
         </div>
@@ -108,3 +101,5 @@ export function CorporateSection() {
     </section>
   );
 }
+
+

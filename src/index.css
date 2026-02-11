@@ -802,19 +802,19 @@
     background-color: #32986e;
   }
 
-  .bg-\[\#E6AE61\] {
-    background-color: #e6ae61;
+  .bg-\[\#fed42d\] {
+    background-color: #fed42d;
   }
 
-  .bg-\[\#E6AE61\]\/10 {
+  .bg-\[\#fed42d\]\/10 {
     background-color: oklab(78.7226% .0325673 .110309 / .1);
   }
 
-  .bg-\[\#E6AE61\]\/20 {
+  .bg-\[\#fed42d\]\/20 {
     background-color: oklab(78.7226% .0325673 .110309 / .2);
   }
 
-  .bg-\[\#E6AE61\]\/30 {
+  .bg-\[\#fed42d\]\/30 {
     background-color: oklab(78.7226% .0325673 .110309 / .3);
   }
 
@@ -869,12 +869,12 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .from-\[\#E6AE61\] {
-    --tw-gradient-from: #e6ae61;
+  .from-\[\#fed42d\] {
+    --tw-gradient-from: #fed42d;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .from-\[\#E6AE61\]\/20 {
+  .from-\[\#fed42d\]\/20 {
     --tw-gradient-from: oklab(78.7226% .0325673 .110309 / .2);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
@@ -917,7 +917,7 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .to-\[\#E6AE61\]\/5 {
+  .to-\[\#fed42d\]\/5 {
     --tw-gradient-to: oklab(78.7226% .0325673 .110309 / .05);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
@@ -1098,8 +1098,8 @@
     color: #333;
   }
 
-  .text-\[\#E6AE61\] {
-    color: #e6ae61;
+  .text-\[\#fed42d\] {
+    color: #fed42d;
   }
 
   .text-white {
@@ -1202,8 +1202,8 @@
   }
 
   @media (hover: hover) {
-    .hover\:border-\[\#E6AE61\]:hover {
-      border-color: #e6ae61;
+    .hover\:border-\[\#fed42d\]:hover {
+      border-color: #fed42d;
     }
   }
 
@@ -1426,7 +1426,7 @@
   --background: #fff;
   --foreground: #333;
   --brand-green: #184f38;
-  --brand-gold: #e6ae61;
+  --brand-gold: #fed42d;
   --brand-text-main: #333;
   --brand-text-secondary: #6b6b6b;
   --brand-section-bg: #ededed;
@@ -1440,11 +1440,11 @@
   --popover-foreground: #333;
   --primary: #184f38;
   --primary-foreground: #fff;
-  --secondary: #e6ae61;
+  --secondary: #fed42d;
   --secondary-foreground: #333;
   --muted: #ededed;
   --muted-foreground: #6b6b6b;
-  --accent: #e6ae61;
+  --accent: #fed42d;
   --accent-foreground: #333;
   --destructive: #d4183d;
   --destructive-foreground: #fff;
@@ -1454,7 +1454,7 @@
   --switch-background: #cbced4;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #e6ae61;
+  --ring: #fed42d;
   --chart-1: oklch(.646 .222 41.116);
   --chart-2: oklch(.6 .118 184.704);
   --chart-3: oklch(.398 .07 227.392);
@@ -1687,3 +1687,5 @@ html {
   inherits: false;
   initial-value: 0;
 }
+
+

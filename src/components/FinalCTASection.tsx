@@ -11,20 +11,23 @@ export function FinalCTASection() {
               Start Building Wealth in Digital Gold Today
             </h2>
             <p className="text-lg lg:text-xl text-white/90">
-              Join thousands of investors who trust GiftMint for their financial growth
+              Join thousands of investors who trust Gfolio for their financial growth
             </p>
           </div>
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <button className="group px-8 py-4 bg-[#E6AE61] text-[#333333] font-semibold rounded-lg hover:bg-[#d4a057] transition-all shadow-lg hover:shadow-xl flex items-center gap-2">
+            <a
+              href="#app-download"
+              className="group px-8 py-4 bg-[#fed42d] text-[#333333] font-semibold rounded-lg hover:bg-[#d4a057] transition-all shadow-lg hover:shadow-xl flex items-center gap-2"
+            >
               Start Saving
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </button>
-            <button className="px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-[#184F38] transition-all flex items-center gap-2">
+            </a>
+            {/* <button className="px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-[#184F38] transition-all flex items-center gap-2">
               <MessageCircle className="w-5 h-5" />
               Talk to Sales
-            </button>
+            </button> */}
           </div>
 
           {/* Trust badges */}
@@ -39,7 +42,7 @@ export function FinalCTASection() {
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
               </svg>
-              <span className="text-sm">Trusted by 10,000+</span>
+              <span className="text-sm">Trusted Platform</span>
             </div>
             <div className="flex items-center gap-2 text-white">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
@@ -53,3 +56,5 @@ export function FinalCTASection() {
     </section>
   );
 }
+
+

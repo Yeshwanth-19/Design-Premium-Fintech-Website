@@ -44,7 +44,7 @@ export function HowItWorksSection() {
         {/* Steps */}
         <div className="relative">
           {/* Connector Line - Desktop */}
-          <div className="hidden lg:block absolute top-1/4 left-0 right-0 h-0.5 bg-[#E6AE61]/30" style={{ top: '60px' }}></div>
+          <div className="hidden lg:block absolute top-1/4 left-0 right-0 h-0.5 bg-[#fed42d]/30" style={{ top: '60px' }}></div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
             {steps.map((step, index) => {
@@ -55,7 +55,7 @@ export function HowItWorksSection() {
                   <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow border border-[#D3D3D3]">
                     {/* Icon with number */}
                     <div className="relative mb-4">
-                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#E6AE61] to-[#d4a057] flex items-center justify-center mx-auto">
+                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#fed42d] to-[#d4a057] flex items-center justify-center mx-auto">
                         <IconComponent className="w-8 h-8 text-white" />
                       </div>
                       <div className="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-[#184F38] flex items-center justify-center">
@@ -77,7 +77,7 @@ export function HowItWorksSection() {
                   {/* Arrow connector for mobile */}
                   {index < steps.length - 1 && (
                     <div className="lg:hidden flex justify-center my-4">
-                      <svg className="w-6 h-6 text-[#E6AE61]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-6 h-6 text-[#fed42d]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
                       </svg>
                     </div>
@@ -98,3 +98,5 @@ export function HowItWorksSection() {
     </section>
   );
 }
+
+

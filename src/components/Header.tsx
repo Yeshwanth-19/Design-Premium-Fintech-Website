@@ -1,5 +1,6 @@
 import { Menu } from 'lucide-react';
 import { useState } from 'react';
+import giftMintLogo from "../assets/logo.png";
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -10,18 +11,19 @@ export function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center">
-            <a href="#" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg bg-[#184F38] flex items-center justify-center">
-                <span className="text-xl font-bold text-[#E6AE61]">GM</span>
-              </div>
-              <span className="font-bold text-xl text-[#184F38]">GiftMint</span>
+            <a href="/" className="flex items-center gap-2">
+              <img
+                src={giftMintLogo}
+                alt="GiftMint"
+                className="h-20 w-auto"
+              />
             </a>
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-8">
+          {/* <nav className="hidden lg:flex items-center gap-8">
             <a href="#products" className="text-sm text-[#333333] hover:text-[#184F38] transition-colors">
-              Products
+              Features
             </a>
             <a href="#how-it-works" className="text-sm text-[#333333] hover:text-[#184F38] transition-colors">
               How It Works
@@ -30,21 +32,24 @@ export function Header() {
               Corporate
             </a>
             <a href="#why-giftmint" className="text-sm text-[#333333] hover:text-[#184F38] transition-colors">
-              Why GiftMint
+              Why Gfolio
             </a>
             <a href="#contact" className="text-sm text-[#333333] hover:text-[#184F38] transition-colors">
               Contact
             </a>
-          </nav>
+          </nav> */}
 
           {/* Desktop CTAs */}
           <div className="hidden lg:flex items-center gap-4">
-            <button className="px-6 py-2.5 text-sm font-medium border border-[#184F38] text-[#184F38] rounded-md hover:bg-[#184F38] hover:text-white transition-colors">
+            {/* <button className="px-6 py-2.5 text-sm font-medium border border-[#184F38] text-[#184F38] rounded-md hover:bg-[#184F38] hover:text-white transition-colors">
               Book Demo
-            </button>
-            <button className="px-6 py-2.5 text-sm font-medium bg-[#E6AE61] text-[#333333] rounded-md hover:bg-[#d4a057] transition-colors shadow-sm">
+            </button> */}
+            <a
+              href="#app-download"
+              className="px-6 py-2.5 text-sm font-medium bg-[#fed42d] text-[#333333] rounded-md hover:bg-[#d4a057] transition-colors shadow-sm"
+            >
               Start Saving
-            </button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -70,7 +75,7 @@ export function Header() {
                 Corporate
               </a>
               <a href="#why-giftmint" className="text-sm text-[#333333] hover:text-[#184F38]">
-                Why GiftMint
+                Why Gfolio
               </a>
               <a href="#contact" className="text-sm text-[#333333] hover:text-[#184F38]">
                 Contact
@@ -79,9 +84,12 @@ export function Header() {
                 <button className="px-6 py-2.5 text-sm font-medium border border-[#184F38] text-[#184F38] rounded-md">
                   Book Demo
                 </button>
-                <button className="px-6 py-2.5 text-sm font-medium bg-[#E6AE61] text-[#333333] rounded-md">
+                <a
+                  href="#app-download"
+                  className="px-6 py-2.5 text-sm font-medium bg-[#fed42d] text-[#333333] rounded-md"
+                >
                   Start Saving
-                </button>
+                </a>
               </div>
             </nav>
           </div>
@@ -90,3 +98,5 @@ export function Header() {
     </header>
   );
 }
+
+
